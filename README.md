@@ -41,12 +41,12 @@ Step through the lessons chronologically. Each commit leaves the tree runnable �
 
 | Step | Commit | Description |
 |---|---|---|
-| 0 | (see git log) | `init: project scaffold` — package.json, tsconfig, .gitignore, README |
-| 1 | (see git log) | `feat(schema): shared Zod contract for contact input` |
-| 2 | (see git log) | `feat(route): webhook POST with raw body signature check` |
-| 3 | (see git log) | `feat(route): cacheable GET with revalidate + tags` |
-| 4 | (see git log) | `feat(action): contact form Server Action with useActionState` |
-| 5 | (see git log) | `feat(decision): pickMutationPath helper + tests` |
+| 0 | [`f90bfe6`](https://github.com/vytharion/nextjs-server-actions-vs-route-handlers/commit/f90bfe6) | `init: project scaffold` — package.json, tsconfig, .gitignore, README |
+| 1 | [`0ac3e8b`](https://github.com/vytharion/nextjs-server-actions-vs-route-handlers/commit/0ac3e8b) | `feat(schema): shared Zod contract for contact input` |
+| 2 | [`8fd140b`](https://github.com/vytharion/nextjs-server-actions-vs-route-handlers/commit/8fd140b) | `feat(route): webhook POST with raw body signature check` |
+| 3 | [`b5f79db`](https://github.com/vytharion/nextjs-server-actions-vs-route-handlers/commit/b5f79db) | `feat(route): cacheable GET with revalidate + tags` |
+| 4 | [`d4badf8`](https://github.com/vytharion/nextjs-server-actions-vs-route-handlers/commit/d4badf8) | `feat(action): contact form Server Action with useActionState` |
+| 5 | [`a15f297`](https://github.com/vytharion/nextjs-server-actions-vs-route-handlers/commit/a15f297) | `feat(decision): pickMutationPath helper + tests` |
 
 To replay a specific step:
 
