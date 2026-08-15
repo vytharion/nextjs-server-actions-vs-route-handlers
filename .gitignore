@@ -1,0 +1,16 @@
+# Secrets — NEVER COMMIT
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials.json
+service-account*.json
+# macOS clutter
+.DS_Store
+# TypeScript / Bun / Node
+node_modules/
+.next/
+dist/
+build/
+*.tsbuildinfo
